@@ -27,6 +27,7 @@
 /* USER CODE BEGIN Includes */
 #include "mpu6050.h"
 #include "stdio.h"
+#include "tim.h"
 
 /* USER CODE END Includes */
 
@@ -47,7 +48,6 @@
 
 /* Private variables ---------------------------------------------------------*/
 /* USER CODE BEGIN Variables */
-extern TIM_HandleTypeDef htim4;
 /* USER CODE END Variables */
 /* Definitions for startSensorTask */
 osThreadId_t startSensorTaskHandle;
